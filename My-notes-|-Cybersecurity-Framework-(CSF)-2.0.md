@@ -1,6 +1,6 @@
 ## My notes | Cybersecurity Framework (CSF) 2.0
 
-### Overview
+### Preface
 
 * ...CSF 2.0 _**provides guidance**_ to organizations to manage cybersecurity risks.
 * ...offers a taxonomy of high-level _**cybersecurity outcomes**_ that can be used by any organization…to better understand, assess, prioritize, and communicate its cybersecurity efforts.
